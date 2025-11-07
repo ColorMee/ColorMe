@@ -1,0 +1,1 @@
+Leia FIREBASE_GUIDE.txt para instruções.

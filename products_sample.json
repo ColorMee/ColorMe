@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Caderno Exemplo 1",
+    "description": "Caderno de colorir — ilustrações originais.",
+    "price": 29.9,
+    "salePrice": null,
+    "category": "Cadernos",
+    "pages": 32,
+    "images": [
+      "assets/images/prod_1.jpg"
+    ],
+    "createdAt": "2025-01-01T00:00:00Z"
+  },
+  {
+    "title": "Caderno Exemplo 2",
+    "description": "Caderno de colorir — ilustrações originais.",
+    "price": 34.9,
+    "salePrice": null,
+    "category": "Cadernos",
+    "pages": 32,
+    "images": [
+      "assets/images/prod_2.jpg"
+    ],
+    "createdAt": "2025-01-01T00:00:00Z"
+  },
+  {
+    "title": "Caderno Exemplo 3",
+    "description": "Caderno de colorir — ilustrações originais.",
+    "price": 39.9,
+    "salePrice": null,
+    "category": "Cadernos",
+    "pages": 32,
+    "images": [
+      "assets/images/prod_3.jpg"
+    ],
+    "createdAt": "2025-01-01T00:00:00Z"
+  },
+  {
+    "title": "Caderno Exemplo 4",
+    "description": "Caderno de colorir — ilustrações originais.",
+    "price": 44.9,
+    "salePrice": null,
+    "category": "Cadernos",
+    "pages": 32,
+    "images": [
+      "assets/images/prod_4.jpg"
+    ],
+    "createdAt": "2025-01-01T00:00:00Z"
+  },
+  {
+    "title": "Caderno Exemplo 5",
+    "description": "Caderno de colorir — ilustrações originais.",
+    "price": 49.9,
+    "salePrice": null,
+    "category": "Cadernos",
+    "pages": 32,
+    "images": [
+      "assets/images/prod_5.jpg"
+    ],
+    "createdAt": "2025-01-01T00:00:00Z"
+  },
+  {
+    "title": "Caderno Exemplo 6",
+    "description": "Caderno de colorir — ilustrações originais.",
+    "price": 54.9,
+    "salePrice": null,
+    "category": "Cadernos",
+    "pages": 32,
+    "images": [
+      "assets/images/prod_6.jpg"
+    ],
+    "createdAt": "2025-01-01T00:00:00Z"
+  }
+]

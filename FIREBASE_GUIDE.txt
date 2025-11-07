@@ -1,0 +1,1 @@
+Siga o guia Firebase para configurar Authentication, Firestore e Storage.
